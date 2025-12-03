@@ -1,0 +1,95 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8e7d3;  /* same color everywhere */
+}
+
+/* Header */
+header {
+    background-color: #f3d6b4;
+    color: black;
+    text-align: center;
+    padding: 25px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Main container */
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 20px auto;
+}
+
+/* Profile section (photo + about me in same row) */
+.profile {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    padding: 10px 0;  /* no box, no background */
+    margin-bottom: 0; /* remove huge space */
+}
+
+.photo img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* About me box removed */
+.about-me {
+    flex: 1;
+}
+
+/* Section Headings */
+section h2 {
+    margin-top: 25px;
+    font-size: 22px;
+    font-weight: bold;
+    border-bottom: 2px solid #000;
+    padding-bottom: 5px;
+}
+
+/* All sections share same background as page */
+section {
+    background-color: #83b4df;
+    padding: 20px;
+    margin: 0;           /* no gaps at all */
+}
+
+/* Normal list style */
+ul {
+    list-style-type: square;
+    padding-left: 20px;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table, th, td {
+    border: 1px solid #444;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #f3d6b4;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+    background-color: #f3d6b4;
+}
